@@ -83,8 +83,14 @@ export default function Footer() {
 
         </div>
 
-        <div className="border-t border-white/10 mt-12 pt-8 text-center text-xs text-slate-400 font-semibold">
-          &copy; {new Date().getFullYear()} 4Pahia. Developed for Indian Drivers. All rights reserved.
+        <div className="border-t border-white/10 mt-12 pt-8 flex flex-col items-center gap-3 text-center">
+          <p className="text-xs text-slate-400 font-semibold">
+            &copy; {new Date().getFullYear()} 4Pahia. Developed for Indian Drivers. All rights reserved.
+          </p>
+          <p className="text-[11px] sm:text-xs font-medium uppercase tracking-[0.25em] text-slate-400">
+            Developed by{' '}
+            <span className="text-amber-400 font-semibold">Vastoratech</span>
+          </p>
         </div>
       </div>
     </footer>
